@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "IUAPFeZkLAYnn2ivZD/c47k6bZxhfw/ORyDMZfOjBV4=",
+  "Source": "AzureAppServicePOC",
+  "BasePath": "_content/AzureAppServicePOC",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
