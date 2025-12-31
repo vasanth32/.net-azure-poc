@@ -147,3 +147,10 @@ D:\PracticeProjects\azure-poc\AzureAppServicePOC\obj\Debug\net8.0\refint\AzureAp
 D:\PracticeProjects\azure-poc\AzureAppServicePOC\obj\Debug\net8.0\AzureAppServicePOC.pdb
 D:\PracticeProjects\azure-poc\AzureAppServicePOC\obj\Debug\net8.0\AzureAppServicePOC.genruntimeconfig.cache
 D:\PracticeProjects\azure-poc\AzureAppServicePOC\obj\Debug\net8.0\ref\AzureAppServicePOC.dll
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\bin\Debug\net8.0\Azure.Storage.Blobs.dll
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\bin\Debug\net8.0\Azure.Storage.Common.dll
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\bin\Debug\net8.0\System.IO.Hashing.dll
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\obj\Debug\net8.0\AzureAppServicePOC.sourcelink.json
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\bin\Debug\net8.0\Azure.Extensions.AspNetCore.Configuration.Secrets.dll
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\bin\Debug\net8.0\Azure.Security.KeyVault.Secrets.dll
+D:\PracticeProjects\azure-poc\AzureAppServicePOC\bin\Debug\net8.0\System.ClientModel.dll

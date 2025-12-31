@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AzureAppServicePOC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68f36985b1584734716a6e09c641944f71ab1421")]
 [assembly: System.Reflection.AssemblyProductAttribute("AzureAppServicePOC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AzureAppServicePOC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
